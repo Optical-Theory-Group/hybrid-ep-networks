@@ -1,0 +1,7 @@
+numpy
+scipy
+matplotlib
+mpmath
+tqdm
+
+# The network library (complex_network) is installed separately, see the README.
