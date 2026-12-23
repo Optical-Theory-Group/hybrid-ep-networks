@@ -2,3 +2,4 @@ __pycache__/
 *.pyc
 datafiles/
 output/
+complex_network/

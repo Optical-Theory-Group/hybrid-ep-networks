@@ -101,7 +101,7 @@ These searches take between a few minutes and an hour.
     python search_example3.py
     python search_example3.py --starts 3000000 --workers 12
 
-The first command uses 200,000 random starts and takes a few minutes. The second is the search used for the paper. Both return the operating point in `configs/`, and so do runs with other seeds (`--seed`). Unlike the operating points of the first two examples, this one is an isolated root that is reached from many different starts, so the outcome does not depend on the path of any single iteration. The design conditions are imposed on one factor of the discriminant, the derivatives are exact, and the roots are found by Levenberg-Marquardt iteration from random starts. The roots are then ranked and the best one is refined to 50 digits. The method is described at the top of `lib/triple_zero.py`. The script writes `ep3_tempdrift_suppress_result.json` and a list of all roots found (`ep3_candidates.json`) to `output/`.
+The first command uses 200,000 random starts and takes a few minutes. The second is the search used for the paper. Both return the operating point in `configs/`, and so do runs with other seeds (`--seed`). Unlike the operating points of the first two examples, this one is an isolated root that is reached from many different starts, so the outcome does not depend on the path of any single iteration. The design conditions are imposed on one factor of the discriminant, the derivatives are exact, and the roots are found by Levenberg-Marquardt iteration from random starts. The roots are then ranked and the best one is refined to 50 digits. The script writes `ep3_tempdrift_suppress_result.json` and a list of all roots found (`ep3_candidates.json`) to `output/`.
 
 ## Citation
 

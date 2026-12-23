@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper given under preferred-citation."
+type: software
+title: "Code for 'Programmable Hybrid Exceptional Points in Passive Scattering Networks'"
+abstract: "Operating points, figure scripts and search algorithms for the paper."
+authors:
+  - family-names: Wang
+    given-names: Kaiyuan
+  - family-names: Byrnes
+    given-names: Niall
+  - family-names: Foreman
+    given-names: Matthew R.
+license: GPL-3.0-only
+preferred-citation:
+  type: article
+  title: "Programmable Hybrid Exceptional Points in Passive Scattering Networks"
+  authors:
+    - family-names: Wang
+      given-names: Kaiyuan
+    - family-names: Byrnes
+      given-names: Niall
+    - family-names: Foreman
+      given-names: Matthew R.
+  journal: "arXiv"
+  year: 2026
+  url: "https://arxiv.org/abs/2607.03040"
+  doi: "10.48550/arXiv.2607.03040"
